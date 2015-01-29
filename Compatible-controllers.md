@@ -76,4 +76,3 @@ These controllers are supported in the latest build.
 * Microsoft Xbox Controller S
 * Microsoft Corp.XboxController S
 * Microsoft Corp.XboxController S Hub
-* 
