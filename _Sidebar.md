@@ -1,12 +1,12 @@
-* Home
-* About
-* Installation
-* Usage
-* Compatible controllers
-* Developer info
-    * Building
-    * Yosemite and signed drivers
-    * Debugging
-* Licence
+* [Home](https://github.com/d235j/360Controller/wiki)
+* [About](https://github.com/d235j/360Controller/wiki#about)
+* [Installation](https://github.com/d235j/360Controller/wiki#installation)
+* [Usage](https://github.com/d235j/360Controller/wiki#usage)
+* [Compatible controllers](https://github.com/d235j/360Controller/wiki/Compatible-controllers)
+* [Developer info](https://github.com/d235j/360Controller/wiki/Developer-info)
+ * [Building](https://github.com/d235j/360Controller/wiki/Developer-info#building)
+ * [Yosemite and signed drivers](https://github.com/d235j/360Controller/wiki/Developer-info#yosemite-and-signed-drivers)
+ * [Debugging](https://github.com/d235j/360Controller/wiki/Developer-info#debugging)
+* [Licence](https://github.com/d235j/360Controller/wiki/Licence)
 
 (Under construction)
