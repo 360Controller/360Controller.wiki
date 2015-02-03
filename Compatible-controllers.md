@@ -2,19 +2,18 @@ This is a list of currently compatible controllers with the Xbox 360Controller d
 More controllers will be supported as the project goes on.
 
 These controllers are supported in the latest build:
+
+###Xbox 360 devices:
+* Microsoft Xbox 360 Wired Controller
+* Microsoft Xbox 360 Wireless Controller
 * Arcade Game Stick
 * Batarang Wired
+* BETOP GAME FOR WINDOWS
 * Big Ben Controller
-* Chat Pad Keyboard Events
-* Controller
 * DOA4 Stick
-* Game Stop Gamepad 2
-* Game Stop Gamepad 3
-* Game Stop Gamepad 4
-* Guitar Hero
-* Hori Fighting Stick EX2
-* Hori Fighting Stick EX2B
-* Hori Fighting Stick EX2C
+* Game Stop Gamepad (Various Models)
+* Guitar Hero X-plorer Controller
+* Hori Fighting Stick EX2 (Various Models)
 * Hori FSVX
 * Hori Pad EX Turbo
 * Hori Pad EX2 Turbo
@@ -23,10 +22,11 @@ These controllers are supported in the latest build:
 * Hori Unnamed Blue Solo
 * Joytek Xbox 360
 * Konami Dance Pad
-* Logitech F310
-* Logitech F510
-* Logitech F710
+* Logitech F310 (Xinput)
+* Logitech F510 (Xinput)
+* Logitech F710 (Xinput)
 * Mad Catz Brawl Stick
+* Mad Catz Fight Pad
 * Mad Catz Fight Stick Neo
 * Mad Catz FPS Pro
 * Mad Catz Gamepad
@@ -37,12 +37,7 @@ These controllers are supported in the latest build:
 * Mad Catz Pad 3
 * Mad Catz Portable Drum
 * Mad Catz Pro Gamepad
-* Microsoft Corp.XboxController S
-* Microsoft Corp.XboxController S Hub
-* Microsoft X-Boxpad(Japan)
-* Microsoft X-Boxpadv1(US)
-* Microsoft Xbox Controller S
-* Microsoft Xbox One Controller
+* Mortal Kombat Fight Stick
 * MVC2TE Stick
 * MVC2TE Stick 2
 * PDP Afterglow
@@ -58,11 +53,11 @@ These controllers are supported in the latest build:
 * Razer Onza 2
 * Razer Onza TE
 * Razer Onza TE 2
+* Razer Sabertooth Elite
 * Red Octane Controller
 * Rock Band Drums
 * Rock Band Guitar
 * Rock Candy
-* Rock Candy Gamepad for Xbox One
 * Saitek CB 360
 * SC4VF5 Stick
 * SF4 Fight Pad
@@ -75,4 +70,15 @@ These controllers are supported in the latest build:
 * Strike Controller
 * Thrustmaster GPX Lightback
 * TSZ Pelican
+
+###Original Xbox devices:
+* Microsoft Xbox Controller S
+* Microsoft Xbox Controller S Hub
+* Microsoft X-Box pad (Japan)
+* Microsoft X-Box pad v1(US)
+* Microsoft Xbox Controller S
 * Chinese-made Xbox Controller
+
+###Xbox One controllers:
+* Microsoft Xbox One Controller (Wired)
+* Rock Candy Gamepad for Xbox One
