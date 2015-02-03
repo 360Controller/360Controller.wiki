@@ -3,10 +3,11 @@
 * [Installation](https://github.com/d235j/360Controller/wiki#installation)
 * [Usage](https://github.com/d235j/360Controller/wiki#usage)
 * [Compatible controllers](https://github.com/d235j/360Controller/wiki/Compatible-controllers)
+ * [Xbox 360](https://github.com/d235j/360Controller/wiki/Compatible-controllers#xbox-360-devices)
+ * [Xbox Original](https://github.com/d235j/360Controller/wiki/Compatible-controllers#original-xbox-devices)
+ * [Xbox One](https://github.com/d235j/360Controller/wiki/Compatible-controllers#xbox-one-devices)
 * [Developer info](https://github.com/d235j/360Controller/wiki/Developer-info)
  * [Building](https://github.com/d235j/360Controller/wiki/Developer-info#building)
  * [Yosemite and signed drivers](https://github.com/d235j/360Controller/wiki/Developer-info#yosemite-and-signed-drivers)
  * [Debugging](https://github.com/d235j/360Controller/wiki/Developer-info#debugging)
 * [Licence](https://github.com/d235j/360Controller/wiki/Licence)
-
-(Under construction)
