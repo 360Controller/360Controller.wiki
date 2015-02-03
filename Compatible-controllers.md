@@ -1,4 +1,5 @@
-(notice that the latest available binary (0.14) still doesnt support all these devices, if you have one of these and they dont work, please wait the next release, thanks!)
+*(notice that the latest available binary (0.14) still doesnt support all these devices, if you have one of these and they dont work, please wait the next release, thanks!)*
+
 
 This is a list of currently compatible controllers with the Xbox 360 Controller driver for Mac OS X.
 More controllers will be supported as the project goes on.
