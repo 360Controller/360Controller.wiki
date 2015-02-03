@@ -1,4 +1,4 @@
-This is a list of currently compatible controllers with the Xbox 360Controller driver for Mac OS X.
+This is a list of currently compatible controllers with the Xbox 360 Controller driver for Mac OS X.
 More controllers will be supported as the project goes on.
 
 These controllers are supported in the latest build:
