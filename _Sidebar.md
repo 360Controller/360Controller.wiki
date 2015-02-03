@@ -10,4 +10,5 @@
  * [Building](https://github.com/d235j/360Controller/wiki/Developer-info#building)
  * [Yosemite and signed drivers](https://github.com/d235j/360Controller/wiki/Developer-info#yosemite-and-signed-drivers)
  * [Debugging](https://github.com/d235j/360Controller/wiki/Developer-info#debugging)
+* [Force Feedback Games](https://github.com/d235j/360Controller/wiki/Force-Feedback-Compatible-Games)
 * [Licence](https://github.com/d235j/360Controller/wiki/Licence)
