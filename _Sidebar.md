@@ -2,6 +2,7 @@
 * [About](https://github.com/d235j/360Controller/wiki#about)
 * [Installation](https://github.com/d235j/360Controller/wiki#installation)
 * [Usage](https://github.com/d235j/360Controller/wiki#usage)
+ * [Compatible Games](https://github.com/d235j/360Controller/wiki/Games)
 * [Compatible controllers](https://github.com/d235j/360Controller/wiki/Compatible-controllers)
  * [Xbox 360](https://github.com/d235j/360Controller/wiki/Compatible-controllers#xbox-360-devices)
  * [Original Xbox](https://github.com/d235j/360Controller/wiki/Compatible-controllers#original-xbox-devices)
