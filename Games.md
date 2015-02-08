@@ -1,5 +1,9 @@
 Use this page to list which games are supported.
 
+### Distance
+
+Works once selecting the device then the correct scheme for the device. Does rumble a lot though.
+
 ### Counter Strike Global Offensive
 
 What works: Controller rumbles, right trigger fires, left stick moves sideways and looks vertically.
