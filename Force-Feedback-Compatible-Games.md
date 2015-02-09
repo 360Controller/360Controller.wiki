@@ -5,6 +5,7 @@ So we gathered a few ones here, feel free to include new ones.
 * FEZ
 * Dust: An Elysian Tail
 * Jammin Racer
+* Towerfall
 
 ##Emulators
 * PCSX-R (PSone)
