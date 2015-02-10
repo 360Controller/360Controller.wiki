@@ -7,4 +7,5 @@ Works once selecting the device then the correct scheme for the device. Does rum
 ### Counter Strike Global Offensive
 
 *What works*: Controller rumbles, right trigger fires, left stick moves sideways and looks vertically.
+
 *What doesn't work*: Everything else.
