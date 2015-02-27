@@ -9,3 +9,7 @@ Works once selecting the device then the correct scheme for the device. Does rum
 *What works*: Controller rumbles, right trigger fires, left stick moves sideways and looks vertically.
 
 *What doesn't work*: Everything else.
+
+### Runner2: Future Legend of Rhythm Alien
+
+*What doesn't work*: Everything.
