@@ -14,8 +14,3 @@ Works once selecting the device then the correct scheme for the device. Does rum
 
 *What doesn't work*: Everything.
 
-### Syder Arcade
-
-*What works*: Left thumb stick can move up and down in menu, Start button.
-
-*What doesn't work*: Everything else. 
