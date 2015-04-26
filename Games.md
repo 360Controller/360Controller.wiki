@@ -14,3 +14,6 @@ Works once selecting the device then the correct scheme for the device. Does rum
 
 *What doesn't work*: Everything.
 
+### Deus Ex Human Revolution Ultimate Edition
+
+*What doesn't work*: Everything.
