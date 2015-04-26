@@ -16,4 +16,4 @@ Works once selecting the device then the correct scheme for the device. Does rum
 
 ### Deus Ex Human Revolution Ultimate Edition
 
-*What doesn't work*: Everything.
+*What doesn't work*: Everything. (Model #BB-070)
