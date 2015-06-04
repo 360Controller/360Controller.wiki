@@ -7,7 +7,7 @@
 * [Compatible controllers](https://github.com/d235j/360Controller/wiki/Compatible-controllers)
  * [Xbox 360](https://github.com/d235j/360Controller/wiki/Compatible-controllers#xbox-360-devices)
  * [Original Xbox](https://github.com/d235j/360Controller/wiki/Compatible-controllers#original-xbox-devices)
- * [Xbox One](https://github.com/d235j/360Controller/wiki/Compatible-controllers#xbox-one-devices)
+ * [Xbox One te](https://github.com/d235j/360Controller/wiki/Compatible-controllers#xbox-one-devices)
 * [Developer info](https://github.com/d235j/360Controller/wiki/Developer-info)
  * [Building](https://github.com/d235j/360Controller/wiki/Developer-info#building)
  * [Yosemite and signed drivers](https://github.com/d235j/360Controller/wiki/Developer-info#yosemite-and-signed-drivers)
