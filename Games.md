@@ -10,6 +10,6 @@ Use this page to list which games are supported, and describe its problems and s
 | Don't Starve | Everything | | |
 | ARK: Survival Evolved | Almost everything | ChatPad keys | Early Release game may be issues with game |
 | LIMBO | | Everything | |
-| Divinity - Original Sin EE | | Everything | |
+| Divinity - Original Sin EE | Everything | | |
 | Portal | | Everything | |
 | Portal 2 | Everything | | |
