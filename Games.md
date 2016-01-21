@@ -2,7 +2,7 @@ Use this page to list which games are supported, and describe its problems and s
 
 | Game | What Works | What Doesn't Work | Notes/Caveats |
 | -----|------------|-------------------|---------------|
-| Distance | |All | |
+| Crawl | |All | |
 | Distance | | | Works once selecting the device then the correct scheme for the device. Does rumble a lot though. |
 | Counter Strike Global Offensive | Controller rumbles, right trigger fires, left stick moves sideways and looks vertically. | Everything else. |
 | Runner2: Future Legend of Rhythm Alien | | Everything | |
