@@ -14,3 +14,4 @@ Use this page to list which games are supported, and describe its problems and s
 | Divinity - Original Sin EE | Everything | | |
 | Portal | | Everything | |
 | Portal 2 | Everything | | |
+| Stealth Bastard Deluxe | Everything | | Completely playable but with analog stick only. D-Pad works in menu, level editor requires keyboard/mouse. Tested with original Xbox Controller S |
