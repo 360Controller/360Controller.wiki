@@ -2,16 +2,16 @@ Use this page to list which games are supported, and describe its problems and s
 
 | Game | What Works | What Doesn't Work | Notes/Caveats |
 | -----|------------|-------------------|---------------|
-| Crawl | |All | |
-| Distance | | | Works once selecting the device then the correct scheme for the device. Does rumble a lot though. |
-| Counter Strike Global Offensive | Controller rumbles, right trigger fires, left stick moves sideways and looks vertically. | Everything else. |
-| Runner2: Future Legend of Rhythm Alien | | Everything | |
-| Deus Ex Human Revolution Ultimate Edition | | Everything. (Model #BB-070) |
-| The Witcher 2 | Almost everything -- walking quickly and slowly, looking, buttons, control remapping. | Rumble. When opening the quick menu, the first button press/stick movement inside the menu seems to be ignored. | *Workarounds*: The "back" button can't be remapped in the input settings menu. But it can be remapped by manually editing the `~/Library/Application Support/com.vpltd.TheWitcher2/GameDocuments/Witcher 2/config/User.ini` file. Handy for adding a quick cast macro for Quen since the back button isn't used for anything else. |
-| Don't Starve | Everything | | |
 | ARK: Survival Evolved | Almost everything | ChatPad keys | Early Release game may be issues with game |
-| LIMBO | | Everything | |
+| Counter Strike Global Offensive | Controller rumbles, right trigger fires, left stick moves sideways and looks vertically. | Everything else. |
+| Crawl | |All | |
+| Deus Ex Human Revolution Ultimate Edition | | Everything. (Model #BB-070) |
+| Distance | | | Works once selecting the device then the correct scheme for the device. Does rumble a lot though. |
 | Divinity - Original Sin EE | Everything | | |
+| Don't Starve | Everything | | |
+| LIMBO | | Everything | |
+| Runner2: Future Legend of Rhythm Alien | | Everything | |
 | Portal | | Everything | |
 | Portal 2 | Everything | | |
 | Stealth Bastard Deluxe | Everything | | Completely playable but with analog stick only. D-Pad works in menu, level editor requires keyboard/mouse. Tested with original Xbox Controller S |
+| The Witcher 2 | Almost everything -- walking quickly and slowly, looking, buttons, control remapping. | Rumble. When opening the quick menu, the first button press/stick movement inside the menu seems to be ignored. | *Workarounds*: The "back" button can't be remapped in the input settings menu. But it can be remapped by manually editing the `~/Library/Application Support/com.vpltd.TheWitcher2/GameDocuments/Witcher 2/config/User.ini` file. Handy for adding a quick cast macro for Quen since the back button isn't used for anything else. |
