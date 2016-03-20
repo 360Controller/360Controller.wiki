@@ -10,6 +10,7 @@ Use this page to list which games are supported, and describe its problems and s
 | Divinity - Original Sin EE | Everything | | |
 | Don't Starve | Everything | | |
 | LIMBO | | Everything | |
+| Mega Coin Squad | Everything | | |
 | Runner2: Future Legend of Rhythm Alien | | Everything | |
 | Portal | | Everything | |
 | Portal 2 | Everything | | |
