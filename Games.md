@@ -5,6 +5,7 @@ Use this page to list which games are supported, and describe its problems and s
 | ARK: Survival Evolved | Almost everything | ChatPad keys | Early Release game may be issues with game |
 | Counter Strike Global Offensive | Controller rumbles, right trigger fires, left stick moves sideways and looks vertically. | Everything else. |
 | Crawl | |All | |
+| Descent: Freespace Battle Pack | | Everything | This is a wine packaged game |
 | Deus Ex Human Revolution Ultimate Edition | | Everything. (Model #BB-070) |
 | Distance | | | Works once selecting the device then the correct scheme for the device. Does rumble a lot though. |
 | Divinity - Original Sin EE | Everything | | |
