@@ -10,6 +10,7 @@ Use this page to list which games are supported, and describe its problems and s
 | Distance | | | Works once selecting the device then the correct scheme for the device. Does rumble a lot though. |
 | Divinity - Original Sin EE | Everything | | |
 | Don't Starve | Everything | | |
+| FOFIX | Everything | | Tested with Gamepad Companion X-Plorer Guitar|
 | LIMBO | | Everything | |
 | Mega Coin Squad | Everything | | |
 | Runner2: Future Legend of Rhythm Alien | | Everything | |
