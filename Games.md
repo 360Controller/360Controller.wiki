@@ -11,6 +11,7 @@ Use this page to list which games are supported, and describe its problems and s
 | Divinity - Original Sin EE | Everything | | |
 | Don't Starve | Everything | | |
 | FOFIX | Everything | | Tested with Gamepad Companion X-Plorer Guitar|
+| Life is Strange | Everything | | Tested with Logitech F310 in Xinput mode |
 | LIMBO | | Everything | |
 | Mega Coin Squad | Everything | | |
 | Runner2: Future Legend of Rhythm Alien | | Everything | |
