@@ -10,9 +10,11 @@ Use this page to list which games are supported, and describe its problems and s
 | Distance | | | Works once selecting the device then the correct scheme for the device. Does rumble a lot though. |
 | Divinity - Original Sin EE | Everything | | |
 | Don't Starve | Everything | | |
+| Fighties | Everything Works | | |
 | FOFIX | Everything | | Tested with Gamepad Companion X-Plorer Guitar|
 | Life is Strange | Everything | | Tested with Logitech F310 in Xinput mode |
 | LIMBO | | Everything | |
+| Lovers in a Dangerous Spacetime | Menus and Game with 2 Xbox 360 controllers | Combining multiple Xbox 360 controllers with an "Unknown" controller (even if this controller works fine by itself or with only one other xbox 360 controller) | |
 | Mega Coin Squad | Everything | | |
 | Runner2: Future Legend of Rhythm Alien | | Everything | |
 | Portal | | Everything | |
