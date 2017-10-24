@@ -58,7 +58,7 @@ running unsigned driver code.
 ### Debugging ###
 
 Most of the debugging I did was via printing out text. In 360Controller, you
-can use IOLog(), and the output will appear in system.log. In Feedback360
+can use `IOLog()`, and the output will appear in system.log. In Feedback360
 normal `fprintf(stderr,...)`, and the output will appear on the console of
 whatever application is attempting to use Force Feedback.  In Pref360Control,
 `NSLog()` works as it's an Objective C program, and will output to the console
