@@ -6,7 +6,7 @@ More controllers will be supported as the project goes on.
 
 These controllers are supported in the latest build:
 
-###Xbox 360 devices:
+### Xbox 360 devices:
 * Microsoft Xbox 360 Wired Controller
 * Microsoft Xbox 360 Wireless Controller
 * Arcade Game Stick
@@ -74,7 +74,7 @@ These controllers are supported in the latest build:
 * Thrustmaster GPX Lightback
 * TSZ Pelican
 
-###Original Xbox devices:
+### Original Xbox devices:
 * Microsoft Xbox Controller S
 * Microsoft Xbox Controller S Hub
 * Microsoft X-Box pad (Japan)
@@ -82,6 +82,6 @@ These controllers are supported in the latest build:
 * Microsoft Xbox Controller S
 * Chinese-made Xbox Controller
 
-###Xbox One devices:
+### Xbox One devices:
 * Microsoft Xbox One Controller (Wired)
 * Rock Candy Gamepad for Xbox One
