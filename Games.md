@@ -17,6 +17,7 @@ Use this page to list which games are supported, and describe its problems and s
 | LIMBO | | Everything | |
 | Lovers in a Dangerous Spacetime | Menus and Game with 2 Xbox 360 controllers | Combining multiple Xbox 360 controllers with an "Unknown" controller (even if this controller works fine by itself or with only one other xbox 360 controller) | |
 | Mega Coin Squad | Everything | | |
+|Rocket League|Xbox 360 and Xbox One|All Third-Party controllers||
 | Runner2: Future Legend of Rhythm Alien | | Everything | |
 | Portal | | Everything | |
 | Portal 2 | Everything | | |
