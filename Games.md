@@ -3,6 +3,7 @@ Use this page to list which games are supported, and describe its problems and s
 | Game | What Works | What Doesn't Work | Notes/Caveats |
 | -----|------------|-------------------|---------------|
 | ARK: Survival Evolved | Almost everything | ChatPad keys | Early Release game may be issues with game |
+| Bastion | Everything | | |
 | BattleBlock Theater | Everything | | |
 | Counter Strike Global Offensive | Controller rumbles, right trigger fires, left stick moves sideways and looks vertically. | Everything else. |
 | Crawl | |All | |
