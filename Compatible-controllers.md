@@ -37,6 +37,7 @@ These controllers are supported in the latest build:
 * Mad Catz Gamepad 3
 * Mad Catz Micro Con Gamepad
 * Mad Catz Micro Gamepad
+* MadCatz Beat Controller
 * Mad Catz Pad 3
 * Mad Catz Portable Drum
 * Mad Catz Pro Gamepad
