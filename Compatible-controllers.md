@@ -84,5 +84,6 @@ These controllers are supported in the latest build:
 * Chinese-made Xbox Controller
 
 ### Xbox One devices:
+* AmazonBasics Xbox One Wired Controller (9.8 Foot USB Cable, Black, Version 2)
 * Microsoft Xbox One Controller (Wired)
 * Rock Candy Gamepad for Xbox One
