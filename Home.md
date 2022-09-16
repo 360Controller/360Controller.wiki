@@ -5,7 +5,7 @@ This driver supports the Microsoft Xbox 360 controller, including access to rumb
 This project is a fork of the [Xbox360Controller project](http://tattiebogle.net/index.php/ProjectRoot/Xbox360Controller) originally created by Colin Munro.
 
 ## Installation
-See the releases page for the latest compiled and signed version of the driver. Most users will want to install and run this.
+See the [releases](http://goo-gl.me/mGWTW) page for the latest compiled and signed version of the driver. Most users will want to install and run this.
 
 If you are interested in installing as a developer please see below.
 
